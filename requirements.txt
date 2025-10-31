@@ -1,0 +1,6 @@
+Flask==2.2.5
+Flask-SQLAlchemy==3.0.3
+SQLAlchemy==1.4.47
+# REMOVED: dependencias del proyecto anterior (Python). No aplican al proyecto PHP+MySQL.
+python-dotenv==1.0.0
+python-dotenv==1.0.0
